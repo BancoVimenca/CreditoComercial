@@ -59,7 +59,7 @@ import descartarArchivosDesembolso from '@salesforce/apex/FSC_RlaAccionesControl
 import enviarAArchivoYCustodia from '@salesforce/apex/FSC_RlaAccionesController.enviarAArchivoYCustodia';
 import solicitarExcepcionBuro from '@salesforce/apex/FSC_RlaAccionesController.solicitarExcepcionBuro';
 import marcarDocCompletaAnalisis from '@salesforce/apex/FSC_RlaAccionesController.marcarDocCompletaAnalisis';
-import regenerarPlanillaSolicitud from '@salesforce/apex/FSC_RlaAccionesController.regenerarPlanillaSolicitud';
+import regenerarPlanillaSolicitud from '@salesforce/apex/FSC_RegenerarPlanillaController.regenerarPlanillaSolicitud';
 import actualizarSubestadoGeneracionPagares from '@salesforce/apex/FSC_RlaAccionesController.actualizarSubestadoGeneracionPagares';
 import rechazarPorCliente from '@salesforce/apex/FSC_RlaAccionesController.rechazarPorCliente';
 import consultarEstadoFirma from '@salesforce/apex/FSC_RlaAccionesController.consultarEstadoFirma';
