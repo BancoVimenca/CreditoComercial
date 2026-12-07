@@ -1,4 +1,4 @@
-﻿<template>
+<template>
 	<lightning-card class="actionsCard">
 		<template if:true={showSpinner}>
 			<lightning-spinner alternative-text="Procesando"></lightning-spinner>
@@ -596,6 +596,16 @@
 									variant="brand-outline"
 									label="Regenerar planilla"
 									onclick={handleRegenerarPlanilla}>
+								</lightning-button>
+							</div>
+						</template>
+
+						<template if:true={showRecepcionDocs}>
+							<div class="btnRow center">
+								<lightning-button
+									variant="destructive"
+									label="Desestimar"
+									onclick={openModalRechazo}>
 								</lightning-button>
 							</div>
 						</template>
